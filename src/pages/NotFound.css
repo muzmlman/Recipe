@@ -1,0 +1,77 @@
+import './NotFound.css';
+
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.not-found-content {
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+}
+
+.not-found-code {
+  margin: 0 0 16px 0;
+  font-size: 120px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.not-found-title {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.not-found-message {
+  margin: 0 0 32px 0;
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.not-found-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.not-found-buttons button {
+  flex: 1;
+  min-width: 150px;
+}
+
+@media (max-width: 480px) {
+  .not-found-content {
+    padding: 40px 20px;
+  }
+
+  .not-found-code {
+    font-size: 80px;
+  }
+
+  .not-found-title {
+    font-size: 22px;
+  }
+
+  .not-found-buttons {
+    flex-direction: column;
+  }
+
+  .not-found-buttons button {
+    width: 100%;
+  }
+}

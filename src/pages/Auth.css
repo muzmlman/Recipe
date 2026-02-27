@@ -1,0 +1,92 @@
+import './Auth.css';
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 20px;
+}
+
+.auth-card {
+  background: white;
+  border-radius: 0;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: none;
+  border: 1px solid #ddd;
+}
+
+.auth-card h1 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+}
+
+.auth-subtitle {
+  margin: 0 0 32px 0;
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+.auth-card form {
+  margin-bottom: 20px;
+}
+
+.error-message {
+  padding: 12px;
+  margin-bottom: 16px;
+  background-color: white;
+  color: #333;
+  border-radius: 0;
+  font-size: 14px;
+  border-left: 1px solid #333;
+}
+
+.auth-button {
+  width: 100%;
+}
+
+.auth-footer {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin: 20px 0;
+}
+
+.auth-footer a {
+  color: #333;
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+.auth-footer a:hover {
+  text-decoration: none;
+}
+
+.demo-credentials {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: white;
+  border-radius: 0;
+  border: 1px solid #ddd;
+}
+
+.demo-title {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  font-weight: 400;
+  color: #333;
+  text-transform: uppercase;
+}
+
+.demo-credentials p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #666;
+  font-family: monospace;
+}

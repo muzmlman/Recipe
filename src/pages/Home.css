@@ -1,0 +1,128 @@
+import './Home.css';
+
+.home {
+  min-height: 100vh;
+  background: white;
+}
+
+.home-hero {
+  background: #f5f5f5;
+  color: #333;
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.home-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.home-content h1 {
+  margin: 0 0 16px 0;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.home-subtitle {
+  margin: 0 0 32px 0;
+  font-size: 16px;
+  opacity: 1;
+  line-height: 1.6;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-btn {
+  min-width: 150px;
+}
+
+.home-illustration {
+  flex: 1;
+  display: none;
+}
+
+.recipe-illustration {
+  font-size: 200px;
+}
+
+.home-features {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.home-features h2 {
+  margin: 0 0 40px 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 20px;
+  border-radius: 0;
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.feature-card:hover {
+  transform: none;
+  box-shadow: none;
+  background: white;
+}
+
+.feature-icon {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.feature-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .home-content h1 {
+    font-size: 36px;
+  }
+
+  .recipe-illustration {
+    font-size: 120px;
+  }
+
+  .home-features h2 {
+    font-size: 28px;
+  }
+}
